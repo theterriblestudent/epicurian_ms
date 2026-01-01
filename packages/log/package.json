@@ -1,0 +1,22 @@
+{
+  "name": "@epicurian/logger",
+  "version": "0.0.1",
+  "description": "Logger for the system.",
+  "license": "ISC",
+  "author": "theterriblestudent",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "build:pack": "tsc && npm pack"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "winston": "^3.19.0"
+  }
+}

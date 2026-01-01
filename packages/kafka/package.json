@@ -1,0 +1,21 @@
+{
+  "name": "@epicurian/kafka-service",
+  "version": "0.0.1",
+  "description": "Kafka service for the Epicurian application",
+  "main": "dist/index.js",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "build:pack": "tsc && npm pack"
+  },
+  "author": "theterriblestudent",
+  "license": "ISC",
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "@epicurian/logger": "../log"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}

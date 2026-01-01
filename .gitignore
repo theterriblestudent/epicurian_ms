@@ -1,0 +1,4 @@
+packages/kafka/node_modules
+packages/log/node_modules
+packages/log/epicurian-logger-0.0.1.tgz
+packages/log/dist
